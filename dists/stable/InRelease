@@ -5,23 +5,23 @@ Origin: qemu-patch
 Label: qemu-patch
 Suite: stable
 Codename: stable
-Date: Thu, 29 Oct 2026 07:58:08 UTC
+Date: Sun, 29 Nov 2026 09:47:55 UTC
 Architectures: arm64
 Components: main
 Description: Patched QEMU user emulation packages with 47-bit VA fix for ARM64
 MD5Sum:
- 8f601cf02784337a7ac15ad8a986b428 659 main/binary-arm64/Packages
- 69b63366489d49308a4bf3bbd1ab2bca 424 main/binary-arm64/Packages.gz
+ 487d86d01239c2b4dee6aab7384eca06 659 main/binary-arm64/Packages
+ b7b3b234d4b43f88f4c559aa449ed8ac 421 main/binary-arm64/Packages.gz
 SHA1:
- 90918a1d0350d0ec6aaca8da32296ebfb259f816 659 main/binary-arm64/Packages
- 4f6738d8ffde640cd64f1af9b51060cef6c6aee4 424 main/binary-arm64/Packages.gz
+ 9a7a89c3282ea7ecd6f5cd774bf89076a6b925c8 659 main/binary-arm64/Packages
+ ae2f2ffb87e1177a155ac90970a14d7fe918c0c0 421 main/binary-arm64/Packages.gz
 SHA256:
- 0f9b22a8410ca5da9896b74661e37eed75bb03f56f2346191e0341a107e51918 659 main/binary-arm64/Packages
- e6c8b51d6716bda7714e06711dd727233aec9e72f1ee3eec148a9e1f47dc5ad3 424 main/binary-arm64/Packages.gz
+ 570d90e67a47c716a28bdb808430161036d44883cccf8a8565f33e4ac376a1c3 659 main/binary-arm64/Packages
+ bb7ecf69359c5fb5e937ceba8fbde56bf048e651a422c7681622f2547f106432 421 main/binary-arm64/Packages.gz
 -----BEGIN PGP SIGNATURE-----
 
-iHUEARYKAB0WIQQBiOMC3xp7RG/TKcMje9QVePTDygUCauL8kAAKCRAje9QVePTD
-yi2VAQDXZiGNe8ZXHX1KYkKwF2YPqgFEqTBr2Dh8EYxQ4Yjc9wD/ddTYF5qzOqf6
-MmIE5BQBNY2MT2dq9UpR1bf2A9gdhg8=
-=yenR
+iHUEARYKAB0WIQQBiOMC3xp7RG/TKcMje9QVePTDygUCawv0ywAKCRAje9QVePTD
+yrfsAP4jkIPCYs8MJCNA5ANaQ6oSddge7i36ESB/MAyu4SZ/6wEAk25RiSY0PrTs
+q9Vs5mzrDq88Qc4Ak5xIHqUAgjIWMQ4=
+=6h+t
 -----END PGP SIGNATURE-----
