@@ -1,15 +1,15 @@
 Package: qemu-user-static
-Version: 2:11.1.4-1+guestbase
+Version: 2:11.2.0-1+guestbase
 Architecture: arm64
 Maintainer: Custom Build <local@localhost>
 Conflicts: qemu-user, qemu-user-binfmt
 Replaces: qemu-user, qemu-user-binfmt
 Provides: qemu-user, qemu-user-binfmt, qemu-user-x86-64-patched
-Filename: pool/main/qemu-user-static_11.1.4-1+guestbase_arm64.deb
-Size: 5172196
-MD5sum: 3223dcd34e23e46d04ce109244c995ee
-SHA1: 3a17cf588c6ae0307c97231f8cbab0bc58ad36d1
-SHA256: f9f7ca0ea3358cbdb400be63d0676ee228787ae73587331caa76562f2a4b0f31
+Filename: pool/main/qemu-user-static_11.2.0-1+guestbase_arm64.deb
+Size: 5225990
+MD5sum: 63c3f2799804103a9d6d5a516c3a793c
+SHA1: e728953515e1e08e4ef66dc5f308dfd472d1fc18
+SHA256: f533f4c4ac3ec3be8532552b4dc328c7b92f8c79874ba714bd98c517b5f49de2
 Section: otherosfs
 Priority: optional
 Description: Patched static QEMU x86_64 emulator with 0x800000000000 guest_base default and systemd-binfmt integration
