@@ -5,7 +5,7 @@ Origin: qemu-patch
 Label: qemu-patch
 Suite: stable
 Codename: stable
-Date: Mon, 28 Dec 2026 09:17:42 UTC
+Date: Tue, 29 Dec 2026 09:02:55 UTC
 Architectures: arm64
 Components: main
 Description: Patched QEMU user emulation packages with 47-bit VA fix for ARM64
@@ -20,8 +20,8 @@ SHA256:
  9d2545a19d31e1a0ca053d66e72f7179997e2aee620b4b7a56a2f27fccab14eb 424 main/binary-arm64/Packages.gz
 -----BEGIN PGP SIGNATURE-----
 
-iHUEARYKAB0WIQQBiOMC3xp7RG/TKcMje9QVePTDygUCazIpNgAKCRAje9QVePTD
-yqJMAQCj0VWAHvhYPdCDbS3MoPNuBj7deV2OFrcz3e5SFFSaSwEA4y42pwXcOeL2
-tVwLm6xT+Lof3B8u8pvUq+DaHH12+QE=
-=6tbB
+iHUEARYKAB0WIQQBiOMC3xp7RG/TKcMje9QVePTDygUCazN3PwAKCRAje9QVePTD
+yuTnAP46QA+GpRyUUGTiEBHZ9+A5IVtulKStBAgR75WzqCI/jgD+O2Jm/Sbgposo
+9uFGKI3Hc6RWKWHu3mQZK3MDTYGAVwI=
+=0/K4
 -----END PGP SIGNATURE-----
