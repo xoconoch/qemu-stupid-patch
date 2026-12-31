@@ -2,7 +2,7 @@ Origin: qemu-patch
 Label: qemu-patch
 Suite: stable
 Codename: stable
-Date: Wed, 30 Dec 2026 08:57:32 UTC
+Date: Thu, 31 Dec 2026 08:55:25 UTC
 Architectures: arm64
 Components: main
 Description: Patched QEMU user emulation packages with 47-bit VA fix for ARM64
